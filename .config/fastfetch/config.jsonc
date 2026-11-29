@@ -6,13 +6,14 @@
   "display": {
     "separator": " ",
     "key": { "width": 0 },
-    "percent": { "type": 3 }
+    "percent": { "type": 2 }
   },
   "modules": [
     "title",
     { "type": "custom", "format": "{#keys}╭─ software ──────────────────────" },
     { "type": "os",       "key": "{#keys}│ \udb82\udcd6 os      " },
     { "type": "kernel",   "key": "{#keys}│ \uf17c kernel  " },
+    { "type": "initsystem", "key": "{#keys}│ \udb82\udfae init    " },
     { "type": "packages", "key": "{#keys}│ \uf187 pkgs    " },
     { "type": "shell",    "key": "{#keys}│ \uf120 shell   " },
     { "type": "wm",       "key": "{#keys}│ \uf2d0 wm      " },
