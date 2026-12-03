@@ -129,7 +129,7 @@
                 panes: [
                     // Left column: album art only
                     (
-                        size: "30%",
+                        size: "40%",
                         borders: "RIGHT",
                         pane: Pane(AlbumArt),
                     ),
