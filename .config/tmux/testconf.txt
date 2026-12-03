@@ -1,0 +1,1 @@
+Source the config with tmux source-file ~/.config/tmux/tmux.conf when done
