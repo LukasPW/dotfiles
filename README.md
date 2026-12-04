@@ -45,29 +45,3 @@ Prevents `dotfiles status` from cluttering output with every untracked file in `
 ```bash
 dotfiles config --local status.showUntrackedFiles no
 ```
-
----
-
-## Install packages
-
-Run the install script as root from the dotfiles directory:
-
-```bash
-sudo ./install.sh --install
-```
-
-This reads `packages.txt` and installs everything with pacman.
-
-### Uninstall packages
-
-```bash
-sudo ./install.sh --uninstall
-```
-
-Removes the packages listed in `packages.txt`. Dependencies of other installed packages are left untouched.
-
----
-
-## Branches
-
-Currently a single stable branch. A `dev` branch may be introduced in the future for testing changes before merging to stable. If that happens, this section will be updated with the relevant checkout instructions.
