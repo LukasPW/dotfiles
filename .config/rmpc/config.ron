@@ -145,7 +145,7 @@
                                 ),
                                 (
                                     borders: "TOP",
-                                    size: "12",
+                                    size: "18",
                                     pane: Pane(Cava),
                                 ),
                             ],

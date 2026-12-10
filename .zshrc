@@ -1,8 +1,8 @@
 # Lines configured by zsh-newuser-install
 export EDITOR=nvim
 HISTFILE=~/.histfile
-HISTSIZE=100
-SAVEHIST=100
+HISTSIZE=200
+SAVEHIST=200
 bindkey -e
 # End of lines configured by zsh-newuser-install
 

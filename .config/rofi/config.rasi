@@ -15,7 +15,7 @@ configuration {
 }
 
 window {
-    width:            600px;
+    width:            400px;
     background-color: @bg;
     border:           2px;
     border-color:     @outline;
