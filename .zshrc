@@ -9,7 +9,7 @@ bindkey -e
 # The following lines were added by compinstall
 zstyle :compinstall filename '/home/aswdxtbyyn/.zshrc'
 
-alias dotfiles='git --git-dir="$HOME/dotfiles/" --work-tree="$HOME"'
+alias dotfiles='git --git-dir="$HOME/.dotfiles/" --work-tree="$HOME"'
 
 autoload -Uz compinit
 compinit

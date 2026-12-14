@@ -45,3 +45,28 @@ Prevents `dotfiles status` from cluttering output with every untracked file in `
 ```bash
 dotfiles config --local status.showUntrackedFiles no
 ```
+
+---
+
+## Install Dependencies / Recommended Programs
+
+While intended to be modular and not heavily dependant on specific programs you would have to do manual changes to each config file and quickshell module the change would
+effect in the current state, if you want to swap out any of the recommended programs feel free but remember that as of now only the recommended path is fully supported.
+
+### Arch linux
+
+```sh
+root: pacman -S matugen rofi quickshell thunar fzf ripgrep swayidle awww kitty grim slurp libnotify
+```
+
+### NixOS
+Just use the flake in the repo, if you install the dofiles correctly the .zshrc comes with the alias:
+```sh
+fnrs#<hostname>
+```
+
+### Gentoo Linux (openrc)
+
+```sh
+root: emerge -av x11-misc/matugen x11-misc/rofi  gui-apps/quickshell xfce-base/thunar app-shells/fzf sys-apps/ripgrep gui-apps/swayidle gui-apps/awww x11-terms/kitty gui-apps/grim gui-apps/slurp x11-libs/libnotify
+```
