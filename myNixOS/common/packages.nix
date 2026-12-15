@@ -37,6 +37,10 @@
     jq
     fetch
     tmux
+    feh
+    rmpc
+    ffmpeg
+
 
     #3D Printing Utils
     orca-slicer
@@ -72,6 +76,7 @@
     pamixer
     playerctl
     cava
+    mpc
 
     # Dev / languages / runtimes
     gcc
@@ -102,6 +107,8 @@
     xarchiver
     tumbler
     kdePackages.kdenlive
+    audacity
+    gajim
 
     #Fun
     pipes

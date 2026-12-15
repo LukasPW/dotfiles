@@ -1,7 +1,7 @@
 { config, pkgs, lib, ... }: 
   let
   sddm-astronaut = pkgs.sddm-astronaut.override {
-      embeddedTheme = "cyberpunk";
+      embeddedTheme = "japanese_aesthetic";
       themeConfig = { };
     };
   in {
@@ -10,7 +10,10 @@
   #programs.niri.enable = true;
 
     #services.displayManager.sddm.enable = true;
-    environment.systemPackages = [ sddm-astronaut ];
+    environment.systemPackages = with pkgs;[ 
+    sddm-astronaut 
+    (pkgs.btop.override { cudaSupport = true; })
+  ];
     services.displayManager.sddm = {
       enable = true;
       package = lib.mkForce pkgs.kdePackages.sddm;

@@ -46,6 +46,25 @@
     SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", MODE="0666"
   '';
 
+  #MPD for rmpc
+services.mpd = {
+  enable = true;
+  user = "aswdxtbyyn";
+  settings = {
+    music_directory = "/home/aswdxtbyyn/Music";   # adjust to your path
+    audio_output = [
+      {
+        type = "pipewire";
+        name = "PipeWire Output";
+      }
+    ];
+  };
+};
+
+systemd.services.mpd.environment = {
+  XDG_RUNTIME_DIR = "/run/user/1000";   # verify with: id -u
+};
+
   #wayland Electron fixes
 	environment.sessionVariables = {
  		 NIXOS_OZONE_WL = "1";
