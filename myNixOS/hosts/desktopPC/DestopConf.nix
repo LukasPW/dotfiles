@@ -15,8 +15,11 @@
   # Enable networking
   networking.networkmanager.enable = true;
 
-  # Enable CUPS to print documents.
-  services.printing.enable = true;
+fileSystems."/mnt/BulkStorage" = {
+  device = "/dev/disk/by-uuid/12a1082b-661b-4458-bc57-de9e33dc8fbb";
+  fsType = "ext4";
+  options = [ "nofail" ];
+};
 
   # Allow unfree packages
   #nixpkgs.config.allowUnfree = true;
