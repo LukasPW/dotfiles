@@ -5,10 +5,10 @@ import "../"
 
 Text {
   id: root
-  text: SysInfo.kernel + " | "
+  text: "| " + SysInfo.kernel + " | "
   color: Theme.secondary
   font {
     family: Theme.fontFamily
-    pixelSize: Theme.fontSizeLarge
+    pixelSize: Theme.fontSizeSmall
   }
 }

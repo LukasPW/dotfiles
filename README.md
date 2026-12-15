@@ -56,7 +56,7 @@ effect in the current state, if you want to swap out any of the recommended prog
 ### Arch linux
 
 ```sh
-root: pacman -S matugen rofi quickshell thunar fzf ripgrep swayidle awww kitty grim slurp libnotify
+root: pacman -S matugen rofi quickshell thunar fzf ripgrep swayidle awww kitty grim slurp libnotify networkmanager nm-applet
 ```
 
 ### NixOS
@@ -68,5 +68,5 @@ fnrs#<hostname>
 ### Gentoo Linux (openrc)
 
 ```sh
-root: emerge -av x11-misc/matugen x11-misc/rofi  gui-apps/quickshell xfce-base/thunar app-shells/fzf sys-apps/ripgrep gui-apps/swayidle gui-apps/awww x11-terms/kitty gui-apps/grim gui-apps/slurp x11-libs/libnotify
+root: emerge -av x11-misc/matugen x11-misc/rofi  gui-apps/quickshell xfce-base/thunar app-shells/fzf sys-apps/ripgrep gui-apps/swayidle gui-apps/awww x11-terms/kitty gui-apps/grim gui-apps/slurp x11-libs/libnotify net-misc/networkmanager gnome-extra/nm-applet
 ```
