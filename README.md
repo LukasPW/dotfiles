@@ -4,7 +4,16 @@ Personal dotfiles managed with a bare git repository. Config files are tracked w
 
 ---
 ## NOTE 
-Feel free to point out issues in the issues tab but I will be Developing this setup for myself first untill further notice. As such I will **not** prioritize any issues found by others and strongly encourage you to either fork this repo and make your own config derived of it or just waiting for a potential future release intended for public use.
+Feel free to point out issues in the issues tab but I will be developing this setup for myself first until further notice. As such I will **not** prioritize any issues found by others and strongly encourage you to either fork this repo and make your own config derived of it, or just wait for a potential future release intended for public use.
+
+---
+
+## Supported Compositors
+
+- MangoWM (main)
+- Hyprland
+- Niri
+- Sway / SwayFX
 
 ---
 
@@ -13,7 +22,7 @@ Feel free to point out issues in the issues tab but I will be Developing this se
 ### 1. Clone the repo
 
 ```bash
-git clone --bare git@github.com:LukasPW/dotfiles.git "$HOME/.dotfiles"
+git clone --bare --depth 1 git@github.com:LukasPW/dotfiles.git "$HOME/.dotfiles"
 ```
 
 ### 2. Define the alias
@@ -30,11 +39,13 @@ Add this to your `.bashrc` or `.zshrc` to persist it across sessions.
 dotfiles checkout
 ```
 
-If git complains about existing files conflicting with the checkout, back them up and remove them, then try again:
+If git complains about existing files conflicting with the checkout, this moves them to a backup folder and tries again:
 
 ```bash
-mkdir -p "$HOME/.dotfiles-backup"
-dotfiles checkout 2>&1 | grep "^\s" | awk '{print $1}' | xargs -I{} mv "$HOME/{}" "$HOME/.dotfiles-backup/{}"
+dotfiles checkout 2>&1 | grep "^[[:space:]]" | sed 's/^[[:space:]]*//' | while IFS= read -r f; do
+  mkdir -p "$HOME/.dotfiles-backup/$(dirname "$f")"
+  mv "$HOME/$f" "$HOME/.dotfiles-backup/$f"
+done
 dotfiles checkout
 ```
 
@@ -50,19 +61,20 @@ dotfiles config --local status.showUntrackedFiles no
 
 ## Install Dependencies / Recommended Programs
 
-While intended to be modular and not heavily dependant on specific programs you would have to do manual changes to each config file and quickshell module the change would
-effect in the current state, if you want to swap out any of the recommended programs feel free but remember that as of now only the recommended path is fully supported.
+This is meant to be modular and not depend heavily on specific programs, but right now swapping one out means manually editing every config file and quickshell module it affects. Feel free to do that, just know only the recommended path is fully supported for now.
 
-### Arch linux
+### Arch Linux
 
 ```sh
 root: pacman -S matugen rofi quickshell thunar fzf ripgrep swayidle awww kitty grim slurp libnotify networkmanager nm-applet
 ```
 
 ### NixOS
-Just use the flake in the repo, if you install the dofiles correctly the .zshrc comes with the alias:
+Just use the flake in the repo, if you install the dotfiles correctly the .zshrc comes with the alias:
 ```sh
 fnrs#<hostname>
+# Alternatively
+root: nixos-rebuild switch --flake ~/myNixOS/<hostname>
 ```
 
 ### Gentoo Linux (openrc)
