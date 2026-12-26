@@ -22,7 +22,7 @@ Feel free to point out issues in the issues tab but I will be developing this se
 ### 1. Clone the repo
 
 ```bash
-git clone --bare --depth 1 git@github.com:LukasPW/dotfiles.git "$HOME/.dotfiles"
+git clone --bare --depth 1 https://github.com/LukasPW/dotfiles.git "$HOME/.dotfiles"
 ```
 
 ### 2. Define the alias
@@ -66,7 +66,7 @@ This is meant to be modular and not depend heavily on specific programs, but rig
 ### Arch Linux
 
 ```sh
-root: pacman -S matugen rofi quickshell thunar fzf ripgrep swayidle awww kitty grim slurp libnotify networkmanager nm-applet
+root: pacman -S matugen rofi quickshell thunar fzf ripgrep swayidle awww kitty grim slurp libnotify networkmanager network-manager-applet
 ```
 
 ### NixOS
