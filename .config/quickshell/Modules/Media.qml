@@ -18,7 +18,7 @@ Text {
         pixelSize: Theme.fontSizeSmall
         weight: 400
     }
-    text: player ? (player.isPlaying ? "\uf04b " : "\uf04c  ") + player.trackTitle : ""
+    text: player ? (player.isPlaying ? "\uf04b " : "\uf04c ") + player.trackTitle : ""
 
     MouseArea {
         anchors.fill: parent

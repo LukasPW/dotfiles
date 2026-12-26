@@ -55,7 +55,8 @@ ShellRoot {
                 anchors.left: parent.left
                 anchors.leftMargin: 8
                 anchors.verticalCenter: parent.verticalCenter
-                DistroIcon {}
+                //DistroIcon {}
+                SysMenu {}
                 Workspaces {}
                 IdleInhibitor {}
                 Brightness {}
@@ -67,13 +68,15 @@ ShellRoot {
                 anchors.rightMargin: 8
                 anchors.leftMargin: 8
                 anchors.verticalCenter: parent.verticalCenter
-                SysMenu {}
                 Kernel {}
                 Media {}
                 Battery {}
                 Volume {}
                 Clock {}
                 Tray {}
+            }
+            Clock {
+              anchors.centerIn: parent
             }
         }
     }

@@ -21,6 +21,7 @@ Text {
     MouseArea {
         anchors.fill:parent
         acceptedButtons: Qt.LeftButton
+        cursorShape: Qt.PointingHandCursor
         onClicked: proc.running = true
     }
 }

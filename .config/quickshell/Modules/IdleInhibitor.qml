@@ -31,6 +31,7 @@ Text {
     MouseArea {
         anchors.fill: parent
         acceptedButtons: Qt.LeftButton
+        cursorShape: Qt.PointingHandCursor
         onClicked: root.inhibiting = !root.inhibiting
     }
 }
