@@ -6,7 +6,7 @@ import "../"
 Text {
     id: root
     //color: Theme.secondary
-    color: mouse.containsMouse ? Theme.tertiary : Theme.secondary
+    color: mouse.containsMouse ? Theme.secondary : Theme.primary
     Behavior on color {
       ColorAnimation { duration: 150}
     }
@@ -15,7 +15,7 @@ Text {
     font {
         family: Theme.fontFamily
         letterSpacing: -1
-        pixelSize: 15
+        pixelSize: Theme.fontSizeLarge
         weight: 400
     }
     MouseArea {
@@ -65,7 +65,7 @@ Text {
        color: Theme.secondary
        font {
          family: Theme.fontFamily
-         pixelSize: 15
+         pixelSize: Theme.fontSizeLarge
          weight: 400
       }
     }

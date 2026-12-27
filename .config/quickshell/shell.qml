@@ -72,7 +72,6 @@ ShellRoot {
                 Media {}
                 Battery {}
                 Volume {}
-                Clock {}
                 Tray {}
             }
             Clock {
