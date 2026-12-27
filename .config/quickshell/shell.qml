@@ -68,8 +68,8 @@ ShellRoot {
                 anchors.rightMargin: 8
                 anchors.leftMargin: 8
                 anchors.verticalCenter: parent.verticalCenter
-                Kernel {}
                 Media {}
+                Kernel {}
                 Battery {}
                 Volume {}
                 Tray {}
