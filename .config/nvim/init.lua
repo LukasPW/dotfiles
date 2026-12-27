@@ -60,7 +60,7 @@ require("lazy").setup({
       -- Enable treesitter highlighting + indent for any buffer that has a parser
       vim.api.nvim_create_autocmd("FileType", {
         callback = function(ev)
-          if pcall(vim.treesitter.start, ev.buf) then
+          if pcall(vim.treesitter.start, ev.buf) and vim.bo[ev.buf].filetype ~= "qml" then
             vim.bo[ev.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
           end
         end,
